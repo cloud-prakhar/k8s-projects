@@ -348,8 +348,10 @@ kubectl get pv                          # should show nothing left from bookstor
 
 **🎉 Module 2 complete.** You've deployed a Bookstore the Kubernetes way: its own namespace, a self-healing web tier
 with rolling updates, configuration and credentials outside the image, and a database with its own persistent disk.
-Revise any term in the [📖 Glossary](../GLOSSARY.md), or go back to the [🏠 Reference home](../README.md) to review
-both modules.
+
+**Next problem:** nobody outside the cluster can reach the Bookstore, nothing limits who can change it, and its data
+still lives on a laptop. Modules 3–5 move it to a real **Amazon EKS** cluster to expose and secure it, run stateful
+parts properly, and scale it. First, build that cluster → [☁️ EKS Lab Setup](../EKS-LAB-SETUP.md)
 
 ---
 
@@ -370,4 +372,4 @@ Everything above is self-contained. These links are for going deeper, not for fi
 
 | ◀ Previous | ▲ Up | Next ▶ |
 |---|:--:|---:|
-| ◀ **[05 Secrets](05-secrets.md)** | [Module 2](README.md) · [Reference home](../README.md) | **[📖 Glossary](../GLOSSARY.md)** ▶ |
+| ◀ **[05 Secrets](05-secrets.md)** | [Module 2](README.md) · [Reference home](../README.md) | **[☁️ EKS Lab Setup](../EKS-LAB-SETUP.md)** ▶ |

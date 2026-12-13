@@ -1,8 +1,8 @@
 # Module 1 — Kubernetes: The Control Room for Containers
 
-[🏠 Reference home](../README.md) · Module 1 of 2
+[🏠 Reference home](../README.md) · Module 1 of 5
 
-**Module 1 — Control Room** › [Module 2 — Deploy Apps](../02-deploy-apps-the-kubernetes-way/README.md)
+**Module 1 — Control Room** › [Module 2 — Deploy Apps](../02-deploy-apps-the-kubernetes-way/README.md) › [Module 3 — Secure & Expose](../03-secure-and-expose-apps/README.md) › [Module 4 — Stateful Apps](../04-run-stateful-apps/README.md) › [Module 5 — Scale Smartly](../05-scale-workloads-smartly/README.md)
 
 ---
 
